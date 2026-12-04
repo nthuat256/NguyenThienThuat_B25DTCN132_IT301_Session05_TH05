@@ -15,7 +15,7 @@ def make_txs():
 
 def make_big_txs(n):
     """Có sẵn. Lịch sử giả lập n giao dịch."""
-    return [["ZP" + str(k), "NAP" if k % 3 == 0 else "CHI", 1000 + k % 9 * 1000] for k in range(n)]
+    return [[f"ZP{k}", "NAP" if k % 3 == 0 else "CHI", 1000 + k % 9 * 1000] for k in range(n)]
 
 
 def money(amount):
